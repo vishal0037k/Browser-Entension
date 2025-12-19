@@ -1,0 +1,215 @@
+
+* {
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  margin: 0px auto;
+  padding: 0%;
+}
+
+body {
+  width: 400px;
+  padding: 16px;
+  margin: 0;
+  background: linear-gradient(180deg, #f9fbff, #eef3ff);
+  color: #1f2937;
+}
+
+/* Title */
+h2 {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #452abd;
+}
+
+/* Textarea */
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #dbe3ff;
+  resize: none;
+  font-size: 14px;
+  background: #ffffff;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15);
+}
+
+/* Buttons wrapper */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+/* Buttons */
+button {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: white;
+  transition: transform 0.15s, box-shadow 0.15s, opacity 0.15s;
+}
+
+/* Grammar button */
+#grammar {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  box-shadow: 0 6px 16px rgba(99, 102, 241, 0.35);
+}
+
+/* Rewrite button */
+#rewrite {
+  background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+  box-shadow: 0 6px 16px rgba(14, 165, 233, 0.35);
+}
+
+/* Button hover */
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+/* Button active */
+button:active {
+  transform: scale(0.97);
+}
+
+/* Loader */
+.loader {
+  display: none;
+  margin: 20px auto;
+  width: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Loader dots */
+.loader span {
+  width: 10px;
+  height: 10px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-radius: 50%;
+  animation: bounce 0.6s infinite alternate;
+}
+
+.loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  from {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+
+  to {
+    transform: translateY(-8px);
+    opacity: 1;
+  }
+}
+
+/* Copy button */
+.copy-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.copy-btn:hover {
+  opacity: 0.9;
+}
+
+/* Output */
+#output {
+  margin-top: 12px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  min-height: 80px;
+  white-space: pre-wrap;
+}
+
+/* Scrollbar (nice touch) */
+textarea::-webkit-scrollbar,
+#output::-webkit-scrollbar {
+  width: 6px;
+}
+
+textarea::-webkit-scrollbar-thumb,
+#output::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 6px;
+}
+
+textarea::-webkit-scrollbar-track,
+#output::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Translate  */
+.translate-section {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+/* Select Language  */
+select {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #dbe3ff;
+  background: white;
+  font-size: 13px;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+#translate {
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  box-shadow: 0 6px 16px rgba(34, 197, 94, 0.35);
+}
+
+/* Detect Language  */
+#detected {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #475569;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+/* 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 */

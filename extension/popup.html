@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Grammar AI</title>
+  <link rel="stylesheet" href="popup.css" />
+  <link rel="shortcut icon" href="./images/logo.jpg" type="image/jpg">
+</head>
+<body>
+  <h2>Grammar AI By ITxSential</h2>
+
+  <textarea id="input" placeholder="Enter or select text..."></textarea>
+
+  <div class="buttons">
+    <button id="grammar">Check Grammar</button>
+    <button id="rewrite">Rewrite</button>
+  </div>
+
+<!-- Language Detection -->
+  <div id="detected" class="detected">
+    Detected Language: —
+  </div>
+
+<!-- Translation -->
+  <div class="translate-section">
+    <select id="language">
+  <!-- English Variants -->
+  <option value="English (India)">English (India)</option>
+  <option value="English (US)">English (US)</option>
+  <option value="English (UK)">English (UK)</option>
+  <option value="English (Australia)">English (Australia)</option>
+
+  <!-- Other Languages -->
+  <option value="Hindi">Hindi</option>
+  <option value="German">German</option>
+  <option value="French">French</option>
+  <option value="Japanese">Japanese</option>
+  <option value="Arabic">Arabic</option>
+</select>
+
+
+    <button id="translate">Translate</button>
+  </div>
+
+<!-- Loader  -->
+ <div id="loader" class="loader">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- output  -->
+  <div id="output"></div>
+
+<!-- copy  -->
+<button id="copy" class="copy-btn">Copy</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Grammar & Rewrite AI",
+  "version": "1.0.0",
+  "description": "Check grammar, rewrite text, detect language, and translate using AI.",
+
+  "permissions": [
+    "activeTab",
+    "contextMenus"
+  ],
+
+  "host_permissions": [
+    "https://api.groq.com/*"
+  ],
+
+  "action": {
+    "default_popup": "popup.html"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+
+ 
+}
